@@ -13,17 +13,11 @@ I'm Ismail Oukha, AI engineer at [Caciopee](https://caciopee.com), in Lens, Fran
 
 <br>
 
-<a href="https://github.com/itsmeismaill/Bird-Detection"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/birdytalk-dark.svg">
-  <img src="assets/birdytalk-light.svg" width="100%" alt="BirdyTalk: a chat where someone sends a photo of a red bird, the assistant calls the predict_bird_species tool and answers that it is a cardinal. Illustration.">
-</picture></a>
+<a href="https://github.com/itsmeismaill/Bird-Detection"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/birdytalk-dark.svg"><img src="assets/birdytalk-light.svg" width="100%" alt="BirdyTalk: a chat where someone sends a photo of a red bird, the assistant calls the predict_bird_species tool and answers that it is a cardinal. Illustration."></picture></a>
 
 **[BirdyTalk](https://github.com/itsmeismaill/Bird-Detection)** is a chat that recognises birds. The language model does not guess: it calls a ResNet-50 classifier through an MCP server, then answers from the result. You can watch each tool call as it happens. I built the API, the MCP server and the Next.js interface.
 
-<a href="https://github.com/itsmeismaill/Query-Optimization"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/bettersql-dark.svg">
-  <img src="assets/bettersql-light.svg" width="100%" alt="BetterSQL: a real screen of the app showing an Oracle execution plan, with a hash join and two full table scans">
-</picture></a>
+<a href="https://github.com/itsmeismaill/Query-Optimization"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/bettersql-dark.svg"><img src="assets/bettersql-light.svg" width="100%" alt="BetterSQL: a real screen of the app showing an Oracle execution plan, with a hash join and two full table scans"></picture></a>
 
 **[BetterSQL](https://github.com/itsmeismaill/Query-Optimization)** checks an Oracle query, runs it, shows its execution plan and suggests a rewrite with a fine-tuned Llama 2. A university project by three of us, with Anas Zenagui and Sohaib Manah. I worked on the Next.js screens and the Flask API behind them.
 
